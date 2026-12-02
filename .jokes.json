@@ -2,14 +2,6 @@
   "history": [
     {
       "joke": "⚠️ API Error: Rate limit exceeded",
-      "timestamp": "2026-11-07T06:27:51.969202+00:00",
-      "category": "error",
-      "hash": "",
-      "sentiment": "neutral",
-      "word_count": 0
-    },
-    {
-      "joke": "⚠️ API Error: Rate limit exceeded",
       "timestamp": "2026-11-07T17:49:06.406700+00:00",
       "category": "error",
       "hash": "",
@@ -394,8 +386,16 @@
     },
     {
       "joke": "⚠️ API Error: You need a subscription to access this API.",
-      "category": "error",
       "timestamp": "2026-12-02T11:05:04.321600+00:00",
+      "category": "error",
+      "hash": "",
+      "sentiment": "neutral",
+      "word_count": 0
+    },
+    {
+      "joke": "⚠️ API Error: You need a subscription to access this API.",
+      "category": "error",
+      "timestamp": "2026-12-02T21:56:23.813469+00:00",
       "hash": "",
       "sentiment": "neutral",
       "word_count": 0
