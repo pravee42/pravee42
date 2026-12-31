@@ -2,14 +2,6 @@
   "history": [
     {
       "joke": "⚠️ API Error: You need a subscription to access this API.",
-      "timestamp": "2026-12-06T20:49:29.184532+00:00",
-      "category": "error",
-      "hash": "",
-      "sentiment": "neutral",
-      "word_count": 0
-    },
-    {
-      "joke": "⚠️ API Error: You need a subscription to access this API.",
       "timestamp": "2026-12-07T08:49:26.137455+00:00",
       "category": "error",
       "hash": "",
@@ -394,8 +386,16 @@
     },
     {
       "joke": "⚠️ API Error: You need a subscription to access this API.",
-      "category": "error",
       "timestamp": "2026-12-31T07:07:57.021445+00:00",
+      "category": "error",
+      "hash": "",
+      "sentiment": "neutral",
+      "word_count": 0
+    },
+    {
+      "joke": "⚠️ API Error: You need a subscription to access this API.",
+      "category": "error",
+      "timestamp": "2026-12-31T20:04:06.384585+00:00",
       "hash": "",
       "sentiment": "neutral",
       "word_count": 0
